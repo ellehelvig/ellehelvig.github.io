@@ -5,12 +5,19 @@ Explore the design choices, executable examples, and limits behind each case stu
 
 [Open the portfolio](https://ellehelvig.github.io/) · [Playbook evidence](https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/docs/evidence-index.md) · [Resolve demo](https://ellehelvig.github.io/peopleops-resolution-agent/) · [Resolve results](https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/evaluation-results.md)
 
+[Watch](https://github.com/ellehelvig/ellehelvig.github.io/blob/main/assets/demos/portfolio.mp4) · [Try](https://ellehelvig.github.io/) · [Evidence](https://github.com/ellehelvig/ellehelvig.github.io/blob/main/README.md)
+
 ## Selected work
 
-- **[HR AI Transformation Playbook](https://github.com/ellehelvig/hr-ai-transformation-playbook):** use-case selection, work redesign, governance, and adoption materials with synthetic demonstrations.
-- **[Resolve](https://github.com/ellehelvig/peopleops-resolution-agent):** fictional HR requests, policy references, simulated human review, and published routing failures. Production use is withheld.
+- **[HR AI Transformation Playbook](https://github.com/ellehelvig/hr-ai-transformation-playbook):** Choose an HR AI use case, redesign the work, and inspect a governed pilot decision on fictional evidence. [Watch](https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/docs/demo.mp4) · [Try](https://github.com/ellehelvig/hr-ai-transformation-playbook#try-a-pilot-evidence-review-no-packages) · [Evidence](https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/docs/evidence-index.md)
 
-- **[Work Experiment Lab](https://elle-helvig-work-experiment-lab.lovable.app):** a public synthetic demonstration of prioritization, experiment design, accuracy gating, and simulated decisions. Its source remains private; no actual study or AI calls are claimed.
+- **[People Leadership OS](https://github.com/ellehelvig/people-leadership-os):** Run a fictional Office of the CPO through issues, a source-linked weekly brief, a project board and decision records. [Watch](https://github.com/ellehelvig/people-leadership-os/blob/main/docs/demo.mp4) · [Try](https://github.com/ellehelvig/people-leadership-os#run-the-brief-check-locally) · [Evidence](https://github.com/ellehelvig/people-leadership-os/blob/main/briefs/2026-w46-cpo-brief.md)
+
+- **[Resolve](https://github.com/ellehelvig/peopleops-resolution-agent):** Follow a fictional HR request through policy lookup and simulated review, then inspect the routing failures that keep production use on hold. [Watch](https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/demo.mp4) · [Try](https://ellehelvig.github.io/peopleops-resolution-agent/) · [Evidence](https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/evaluation-results.md)
+
+- **[Second Look](https://github.com/ellehelvig/second-look):** Follow a fictional candidate from an adverse decision to an explanation, data correction and reconsideration by a different reviewer. [Watch](https://github.com/ellehelvig/second-look/blob/main/docs/demo.mp4) · [Try](https://github.com/ellehelvig/second-look#try-it) · [Evidence](https://github.com/ellehelvig/second-look/blob/main/docs/example-explanation.md)
+
+- **[Work Experiment Lab](https://elle-helvig-work-experiment-lab.lovable.app):** Compare synthetic workplace experiments, see accuracy block scaling, and record a decision with an owner and next review. The source remains private. [Watch](https://github.com/ellehelvig/ellehelvig.github.io/blob/main/assets/demos/work-experiment-lab.mp4) · [Try](https://elle-helvig-work-experiment-lab.lovable.app) · [Evidence](https://elle-helvig-work-experiment-lab.lovable.app/brief)
 
 The site uses static HTML and CSS. It presents reference designs and synthetic demonstrations, with no measured business outcomes or production-readiness claim.
 
@@ -25,6 +32,10 @@ python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
 Open [http://127.0.0.1:8000](http://127.0.0.1:8000). Stop the server with Ctrl+C.
+
+## Automated validation
+
+Run `python3 scripts/check_links.py` to check local destinations. CI adds published GitHub source and anchor checks, plus desktop/mobile browser tests for project links, keyboard navigation, skip-link focus, and horizontal overflow. Run browser checks locally with `npm ci`, `npx playwright install chromium`, and `npm test`.
 
 ## Maintain the site
 
