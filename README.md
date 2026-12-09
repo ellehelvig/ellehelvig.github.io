@@ -33,6 +33,10 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Open [http://127.0.0.1:8000](http://127.0.0.1:8000). Stop the server with Ctrl+C.
 
+## Automated validation
+
+Run `python3 scripts/check_links.py` to check local destinations. CI adds published GitHub source and anchor checks, plus desktop/mobile browser tests for project links, keyboard navigation, skip-link focus, and horizontal overflow. Run browser checks locally with `npm ci`, `npx playwright install chromium`, and `npm test`.
+
 ## Maintain the site
 
 Edit `index.html` for copy and case studies, and `styles.css` for layout. Check desktop, mobile, keyboard navigation, and disclosures before proposing publication. GitHub Pages deploys the default branch after merge; a review branch is not the live site.
