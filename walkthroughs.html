@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project walkthroughs | Elle Helvig</title>
+<meta name="description" content="Five short walkthroughs of Elle Helvig’s HR and applied AI projects: what each does, a fictional example, design lessons and limits.">
+<link rel="canonical" href="https://ellehelvig.github.io/walkthroughs.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=walkthroughs-20261210">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header" id="top">
+<a class="wordmark" href="index.html"><span class="monogram" aria-hidden="true">eh.</span>Elle Helvig</a>
+<nav aria-label="Primary navigation"><a href="#projects">Projects</a><a href="index.html#work">Portfolio</a></nav>
+</header>
+<main class="walkthrough-page" id="main-content" tabindex="-1">
+<div class="walkthrough-intro">
+<p class="eyebrow">A guided look at the work</p>
+<h1>What it does.<br>What I learned.</h1>
+<p>Five short project walkthroughs. Follow a fictional example, see the design choice it exposes, and decide what to explore next. No download, installation or sign-in is needed to read these guides.</p>
+<p class="walkthrough-scope">I defined the HR problems, operating models and decision rules, and built these projects with AI-assisted development. All examples use invented data. These are design lessons and demonstrated software behaviors, not measured business outcomes.</p>
+</div>
+<nav class="walkthrough-index" id="projects" aria-label="Project walkthroughs">
+<a href="#playbook"><span>01</span>HR AI Transformation Playbook</a>
+<a href="#leadership-os"><span>02</span>People Leadership OS</a>
+<a href="#resolve"><span>03</span>Resolve</a>
+<a href="#second-look"><span>04</span>Second Look</a>
+<a href="#work-experiment-lab"><span>05</span>Work Experiment Lab</a>
+</nav>
+<article class="walkthrough" id="playbook" aria-labelledby="playbook-title">
+<p class="eyebrow">01 / Walkthrough</p>
+<h2 id="playbook-title">HR AI Transformation Playbook</h2>
+<h3>What it does</h3><p class="walkthrough-purpose">Turn an HR AI idea into a scoped workflow and a pilot decision that a person can defend.</p>
+<h3>A fictional example</h3>
+<ol class="walkthrough-steps"><li><h4>Start with the work</h4><p>Read the fictional People Partner example. Separate routine tasks, AI-assisted work and decisions that stay with people; name the handoffs and the skills people still need to practice.</p></li><li><h4>Inspect the evidence</h4><p>Follow the worked pilot decision. The checker inspects artifact bytes, versions, dates and observations instead of accepting a polished summary as evidence.</p></li><li><h4>See why a gate matters</h4><p>The ready example is eligible for human review, with its production hold intact. The preserved Resolve failure example pauses. Passing a software check does not authorize a pilot.</p></li></ol>
+<div class="walkthrough-lesson"><h3>What I learned</h3><p>I learned to connect governance to the actual work: owners, handoffs, practice and evidence. A checklist becomes more useful when missing or contradictory evidence changes the next step. A clean technical result still needs a separate human decision.</p></div>
+<h3>Limits</h3><p>A reference toolkit on invented data. It does not demonstrate employee adoption, business impact or production readiness. The preserved Resolve packet is historical evidence, not its current evaluation score.</p>
+<div class="walkthrough-actions"><a href="https://github.com/ellehelvig/hr-ai-transformation-playbook#try-a-pilot-evidence-review-no-packages">Run the saved example locally →</a><a href="https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/docs/pilot-decision-case-study.md">Inspect the worked decision →</a><a href="#projects">Choose another project ↑</a></div>
+</article>
+<article class="walkthrough" id="leadership-os" aria-labelledby="leadership-os-title">
+<p class="eyebrow">02 / Walkthrough</p>
+<h2 id="leadership-os-title">People Leadership OS</h2>
+<h3>What it does</h3><p class="walkthrough-purpose">Give a Chief of Staff a traceable weekly loop from issues to a CPO brief, decisions and follow-through.</p>
+<h3>A fictional example</h3>
+<ol class="walkthrough-steps"><li><h4>Read the brief first</h4><p>Open the fictional Harbor weekly brief. It distinguishes decisions needing the CPO from issues that do not need executive attention.</p></li><li><h4>Trace a claim</h4><p>Open an issue cited by the brief. Check the owner, context and decision request, then compare the brief’s wording with its source.</p></li><li><h4>Inspect the check</h4><p>The checker flags missing citations, citations to closed issues and unreported owner gaps. A decision record preserves the rationale and accountable owner.</p></li></ol>
+<div class="walkthrough-lesson"><h3>What I learned</h3><p>I learned to separate a brief that is traceable from one that is accurate. Software can find a missing owner or a stale source; a Chief of Staff still has to judge whether the summary fairly represents the issue and deserves the CPO’s time.</p></div>
+<h3>Limits</h3><p>Harbor, its people and its issues are fictional. The brief checker does not judge the substance of a decision or authorize employee data in an AI tool.</p>
+<div class="walkthrough-actions"><a href="https://github.com/ellehelvig/people-leadership-os#run-the-brief-check-locally">Run the saved brief check locally →</a><a href="https://github.com/ellehelvig/people-leadership-os/blob/main/briefs/2026-w46-cpo-brief.md">Read the source-linked weekly brief →</a><a href="#projects">Choose another project ↑</a></div>
+</article>
+<article class="walkthrough" id="resolve" aria-labelledby="resolve-title">
+<p class="eyebrow">03 / Walkthrough</p>
+<h2 id="resolve-title">Resolve</h2>
+<h3>What it does</h3><p class="walkthrough-purpose">Explore where a routine HR request can be drafted from policy and where automation must stop for specialist judgment.</p>
+<h3>A fictional example</h3>
+<ol class="walkthrough-steps"><li><h4>Try a routine request</h4><p>In the browser demo, submit “What parental leave am I eligible for?” using the default fictional employee. Inspect the policy citation, fields accessed and pending-review state.</p></li><li><h4>Inspect the review boundary</h4><p>A typed reviewer name can approve or reject the draft. This illustrates a state change; it is not authenticated authorization and executes no employment action.</p></li><li><h4>Look at the failure</h4><p>A complaint to the labor board can look like a relocation request to keyword rules. Compare the published rules-only failures with the separate model-screen evaluation; the browser demo runs the rules alone.</p></li></ol>
+<div class="walkthrough-lesson"><h3>What I learned</h3><p>I learned that identifying the right HR topic is not enough: a request can hide a concern needing a different specialist. Familiar tests missed that problem. The model screen can only escalate, never clear a stop; its improved developer-written results still need an independent practitioner test.</p></div>
+<h3>Limits</h3><p>Fictional policies and people, simulated review and temporary history. The model screen runs in a separate evaluation path. No independent evaluation, field accuracy or production readiness is claimed; the production hold remains.</p>
+<div class="walkthrough-actions"><a href="https://ellehelvig.github.io/peopleops-resolution-agent/">Try the fictional browser demo →</a><a href="https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/evaluation-results.md">Read the results and failure cases →</a><a href="#projects">Choose another project ↑</a></div>
+</article>
+<article class="walkthrough" id="second-look" aria-labelledby="second-look-title">
+<p class="eyebrow">04 / Walkthrough</p>
+<h2 id="second-look-title">Second Look</h2>
+<h3>What it does</h3><p class="walkthrough-purpose">Show what happens after an automated tool contributes to an adverse employment decision: explanation, correction and review by a different person.</p>
+<h3>A fictional example</h3>
+<ol class="walkthrough-steps"><li><h4>Find the wrong data</h4><p>In fictional case LF-2027-0142, a screening tool reads Jordan Rivera’s SQL experience as one year instead of four. The explanation shows the information used.</p></li><li><h4>Request a correction</h4><p>Jordan asks to correct the data and requests reconsideration. Accepted or declined corrections need a reason, and the workflow cannot close a review while a correction is pending.</p></li><li><h4>Make reconsideration substantive</h4><p>A different recruiter weighs the corrected experience and changes the decision. The rationale must address each accepted correction; a generic sign-off is rejected.</p></li></ol>
+<div class="walkthrough-lesson"><h3>What I learned</h3><p>I learned that offering an appeal is only the beginning. The workflow also needs a different reviewer, an ordered record and a rationale showing how corrected information affected reconsideration. Those requirements can be enforced in the example instead of left as reminders.</p></div>
+<h3>Limits</h3><p>A fictional reference workflow with no connection to an applicant tracking system. It does not establish legal coverage or compliance; legal scope and current requirements need separate review.</p>
+<div class="walkthrough-actions"><a href="https://github.com/ellehelvig/second-look#try-it">Run the fictional case locally →</a><a href="https://github.com/ellehelvig/second-look/blob/main/docs/example-explanation.md">Read Jordan’s example explanation →</a><a href="#projects">Choose another project ↑</a></div>
+</article>
+<article class="walkthrough" id="work-experiment-lab" aria-labelledby="work-experiment-lab-title">
+<p class="eyebrow">05 / Walkthrough</p>
+<h2 id="work-experiment-lab-title">Work Experiment Lab</h2>
+<h3>What it does</h3><p class="walkthrough-purpose">Compare workplace improvements and show how a quality safeguard can change a scaling decision even when a scenario looks faster.</p>
+<h3>A fictional example</h3>
+<ol class="walkthrough-steps"><li><h4>Compare the fictional alternatives</h4><p>Open the experiment and inspect its three arms. Look at accuracy and other trade-offs alongside speed rather than treating a ranking as a decision.</p></li><li><h4>Introduce contradictory evidence</h4><p>Choose the faster, less accurate scenario. Its illustrative AI-arm accuracy is 78%, below the example’s 90% safeguard, so the prototype disables scaling.</p></li><li><h4>Record the next step</h4><p>Record a simulated revision decision with an owner and next review. Inspect the brief, then reset the demo to see which state is stored in the browser.</p></li></ol>
+<div class="walkthrough-lesson"><h3>What I learned</h3><p>I learned to make safeguards change the available action. An attractive average or a faster answer should not outweigh a failed quality condition. Recording who owns the revision and when to review it makes the trade-off easier to inspect.</p></div>
+<h3>Limits</h3><p>Northstar and all results are invented aggregates. This is not a participant study and establishes no causal effect or statistical significance. No live AI call or employment decision occurs. History is editable local browser state; source is private.</p>
+<div class="walkthrough-actions"><a href="https://elle-helvig-work-experiment-lab.lovable.app">Try the fictional browser demo →</a><a href="https://elle-helvig-work-experiment-lab.lovable.app/brief">Inspect the experiment brief →</a><a href="#projects">Choose another project ↑</a></div>
+</article>
+</main>
+<footer><span>© 2026 Elle Helvig</span><a href="index.html">Back to portfolio</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

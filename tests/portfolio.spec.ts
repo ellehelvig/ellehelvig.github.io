@@ -1,12 +1,22 @@
 import { test, expect } from '@playwright/test';
 
-test('all five projects expose Watch, Try, and Evidence destinations', async ({ page }) => {
+test('all five projects expose Walkthrough, Try, and Evidence destinations', async ({ page }) => {
   await page.goto('/');
   const work = page.locator('#work');
   await expect(work.getByRole('heading', { level: 3 })).toHaveCount(5);
-  for (const name of ['Watch', 'Try', 'Evidence']) {
+  for (const name of ['Walkthrough', 'Try', 'Evidence']) {
     await expect(work.getByRole('link', { name: new RegExp('^' + name + ':') })).toHaveCount(5);
   }
+  const guides = await work.getByRole('link', { name: /^Walkthrough:/ }).evaluateAll(links => links.map(link => link.getAttribute('href')));
+  for (const guide of guides) {
+    await page.goto(guide!);
+    const article = page.locator(new URL(page.url()).hash);
+    await expect(article.getByRole('heading', { name: 'What it does', exact: true })).toBeVisible();
+    await expect(article.getByRole('heading', { name: 'What I learned', exact: true })).toBeVisible();
+    await expect(article.getByRole('heading', { name: 'Limits', exact: true })).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  }
+  await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 });
