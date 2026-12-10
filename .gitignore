@@ -11,3 +11,7 @@ __pycache__/
 node_modules/
 playwright-report/
 test-results/
+
+# Local design-review captures stay outside the public source tree
+/assets/review/
+/docs/review/
