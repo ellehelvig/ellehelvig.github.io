@@ -11,7 +11,7 @@ Reviewed 3 November 2026. This inventory separates inspected source design from 
 | `favicon-32.png` | Uploaded in the same bd8fb69 commit. It visually resembles the SVG icon; generation source is not recorded. | Excluded from MIT pending origin confirmation |
 | `og-image.png` | Uploaded as `og-image_1.png` in bd8fb69 and renamed in 15f43f1. It contains personal positioning text. Generation source is not recorded. | Entire file excluded from MIT; personal copy all rights reserved |
 
-The new `docs/review/2026-11-03` JPEGs are Playwright screenshots from this review. All four paths are listed in [NOTICE](../NOTICE); they are mixed review records and not MIT design assets. No standalone portrait or stock-photo file is tracked. Repository history records upload attribution, not proof of the uploaded PNGs' original authorship. No imported template was identified in inspected source; uncertain materials are not assumed original.
+The historical `docs/review/2026-11-03` JPEGs were preserved in a verified private archive and removed from the current public tree on 10 December 2026. Their paths remain listed in [NOTICE](../NOTICE); the rights exclusions still apply. New local review captures are ignored. No standalone portrait or stock-photo file is tracked. Repository history records upload attribution, not proof of the uploaded PNGs' original authorship. No imported template was identified in inspected source; uncertain materials are not assumed original.
 
 ## Third-party font dependencies
 

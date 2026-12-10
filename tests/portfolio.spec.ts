@@ -1,11 +1,11 @@
 import { test, expect } from '@playwright/test';
 
-test('all five projects expose Walkthrough, Try, and Evidence destinations', async ({ page }) => {
+test('all five projects expose walkthrough, execution-mode, and evidence destinations', async ({ page }) => {
   await page.goto('/');
   const work = page.locator('#work');
   await expect(work.getByRole('heading', { level: 3 })).toHaveCount(5);
-  for (const name of ['Walkthrough', 'Try', 'Evidence']) {
-    await expect(work.getByRole('link', { name: new RegExp('^' + name + ':') })).toHaveCount(5);
+  for (const [name, count] of [['Walkthrough', 5], ['Evidence', 5], ['Run locally', 3], ['Try in browser', 2]] as const) {
+    await expect(work.getByRole('link', { name: new RegExp('^' + name + ':') })).toHaveCount(count);
   }
   const guides = await work.getByRole('link', { name: /^Walkthrough:/ }).evaluateAll(links => links.map(link => link.getAttribute('href')));
   for (const guide of guides) {
