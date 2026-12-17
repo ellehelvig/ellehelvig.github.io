@@ -18,6 +18,8 @@ test('all five projects expose walkthrough, execution-mode, and evidence destina
   }
   await page.goto('/');
   await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
+  await page.getByRole('link', { name: 'What was tested and what remains unverified', exact: true }).click();
+  await expect(page.getByRole('heading', { name: 'Validation and limits', exact: true })).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
 });
 
