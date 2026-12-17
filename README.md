@@ -1,11 +1,17 @@
 # Elle Helvig | HR transformation and applied AI
 
-A portfolio for HR and AI leaders reviewing my independent project work.
+A portfolio for recruiters and HR/AI leaders reviewing my independent project work for remote Director and Senior Manager roles in talent management, AI enablement, and HR transformation.
 Explore the design choices, executable examples, and limits behind each case study.
 
 [Open the portfolio](https://ellehelvig.github.io/) · [Playbook evidence](https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/docs/evidence-index.md) · [Resolve demo](https://ellehelvig.github.io/peopleops-resolution-agent/) · [Resolve results](https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/evaluation-results.md)
 
 [Project walkthroughs](https://ellehelvig.github.io/walkthroughs.html)
+
+## What I decided and what was tested
+
+I chose the HR problems, project order, case-study structure and evidence boundaries, and built the site with AI-assisted development. The site keeps synthetic software behavior separate from organizational outcomes.
+
+[Validation record](docs/portfolio-validation.md): local/source links, project navigation, keyboard access and desktop/mobile layout were checked. This does not establish employment outcomes, adoption or production readiness.
 
 ## Selected work
 

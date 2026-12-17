@@ -66,7 +66,7 @@ def github_check(url):
 
 args = argparse.ArgumentParser(); args.add_argument("--external", action="store_true"); options = args.parse_args()
 errors = []; checked = 0
-for source in [ROOT / "README.md", ROOT / "index.html", ROOT / "walkthroughs.html"]:
+for source in [ROOT / "README.md", ROOT / "index.html", ROOT / "walkthroughs.html", ROOT / "validation.html"]:
     if not source.exists(): continue
     text = source.read_text(); parser = HTMLLinks(); parser.feed(text)
     links = parser.links
