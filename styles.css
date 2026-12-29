@@ -16,3 +16,4 @@
 
 .hero-note{font-size:13px;line-height:1.6;font-weight:500;color:var(--ink)}
 .validation-table{overflow-x:auto}.validation-table table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.6}.validation-table caption{text-align:left;padding:15px 0;font-weight:600}.validation-table th,.validation-table td{text-align:left;vertical-align:top;padding:14px 12px;border-bottom:1px solid var(--line)}.validation-table a{text-decoration:underline}
+.hero-intro a,.section-heading p a,.walkthrough-intro p a{color:var(--accent);font-weight:500;text-decoration:underline;text-underline-offset:4px}
