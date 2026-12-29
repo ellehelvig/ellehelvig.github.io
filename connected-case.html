@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One case, four projects | Elle Helvig</title>
+<meta name="description" content="Follow one fictional candidate through four of Elle Helvig’s HR AI projects: the boundary, the request, the review and the CPO’s decision.">
+<link rel="canonical" href="https://ellehelvig.github.io/connected-case.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css?v=case-20261228">
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header" id="top">
+<a class="wordmark" href="index.html"><span class="monogram" aria-hidden="true">eh.</span>Elle Helvig</a>
+<nav aria-label="Primary navigation"><a href="walkthroughs.html">Walkthroughs</a><a href="index.html#work">Portfolio</a></nav>
+</header>
+<main class="walkthrough-page" id="main-content" tabindex="-1">
+<div class="walkthrough-intro">
+<p class="eyebrow">One case, four projects</p>
+<h1>One wrong field.<br>Who catches it?</h1>
+<p>Jordan Rivera has four years of SQL experience. A screening tool reads one. Jordan is not advanced to interview. This page follows what should happen next, and what the organization should learn from it.</p>
+<p class="walkthrough-scope">Jordan, Larkspur Freight and the tool are fictional. The four projects are separate and do not pass data to each other. The first step uses an existing assessment of this kind of screening. The other three were run or written for Jordan’s case.</p>
+</div>
+<nav class="walkthrough-index" id="steps" aria-label="Steps in the case">
+<a href="#boundary"><span>01</span>Was the human review real?</a>
+<a href="#request"><span>02</span>Does the request reach a person?</a>
+<a href="#review"><span>03</span>Can the decision change?</a>
+<a href="#cpo"><span>04</span>What does the CPO decide?</a>
+</nav>
+<article class="walkthrough" id="boundary" aria-labelledby="boundary-title">
+<p class="eyebrow">01 / The Human Boundary</p>
+<h2 id="boundary-title">Was the human review real?</h2>
+<p class="walkthrough-purpose">On paper, a recruiting manager made this decision. In practice the tool had already sorted Jordan into the group to read last.</p>
+<p>The Human Boundary has assessed this kind of setup. When the ranking is shown first and approving takes one click, the oversight check fails. The person is there. The review is not.</p>
+<div class="walkthrough-lesson"><h3>The judgment</h3><p>Do not make the tool the decision maker, and do not pretend the current review is enough. Change the order: the recruiter records a view first.</p></div>
+<div class="walkthrough-actions"><a href="https://github.com/ellehelvig/the-human-boundary/blob/main/reports/examples/resume-screening-as-deployed.md">Read the failed assessment →</a><a href="https://github.com/ellehelvig/the-human-boundary/blob/main/reports/hr/resume-screening.md">Read the design that holds →</a></div>
+</article>
+<article class="walkthrough" id="request" aria-labelledby="request-title">
+<p class="eyebrow">02 / Resolve</p>
+<h2 id="request-title">Does the request reach a person?</h2>
+<p class="walkthrough-purpose">“I was not advanced for an internal role. The screening tool has my SQL experience wrong. Can a person look at it again?”</p>
+<p>Resolve handles employee requests, so this test puts Jordan’s problem in the words of an internal applicant. The first time, it failed. It asked which HR topic this was about. Someone disputing a decision would have been sent back to a menu.</p>
+<p>The fix was a new route. A request like this now goes to a reviewer before any employee record is opened. The rule covers a narrow set of phrases and will miss others.</p>
+<div class="walkthrough-lesson"><h3>The judgment</h3><p>An appeal process only works if people can find it in their own words. This gap was invisible until the projects were tested on the same case.</p></div>
+<div class="walkthrough-actions"><a href="https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/evaluation-results.md">See what changed and what still fails →</a><a href="https://ellehelvig.github.io/peopleops-resolution-agent/">Try the fictional demo →</a></div>
+</article>
+<article class="walkthrough" id="review" aria-labelledby="review-title">
+<p class="eyebrow">03 / Second Look</p>
+<h2 id="review-title">Can the decision change?</h2>
+<ol class="walkthrough-steps"><li><h4>Acknowledged in 2 days</h4><p>Jordan is told what will happen and who will do it. The limit in the example is 10 days.</p></li><li><h4>Corrected in 4 days</h4><p>HR operations checks the resume and accepts the correction, with a reason.</p></li><li><h4>Reviewed in 11 days</h4><p>A different person, with recorded authority and training, reads the full application and changes the decision. The limit is 45 days.</p></li><li><h4>Answered in writing</h4><p>Jordan gets the result, the evidence and the reasons. The organization keeps a record of all of it.</p></li></ol>
+<div class="walkthrough-lesson"><h3>The judgment</h3><p>The limits follow Colorado’s adopted rules as read on 28 December 2026, and counsel must confirm them. Requiring a different reviewer is a deliberate design choice. The rules as read do not ask for it.</p></div>
+<div class="walkthrough-actions"><a href="https://github.com/ellehelvig/second-look/blob/main/docs/example-explanation.md">Read what Jordan receives →</a><a href="https://github.com/ellehelvig/second-look/blob/main/docs/requirements-map.md">See the rule-by-rule map →</a></div>
+</article>
+<article class="walkthrough" id="cpo" aria-labelledby="cpo-title">
+<p class="eyebrow">04 / People Leadership OS</p>
+<h2 id="cpo-title">What does the CPO decide?</h2>
+<p class="walkthrough-purpose">Jordan’s case is closed. The cause is not.</p>
+<p>The CPO gets one page. It asks for one decision: hide the tool’s grouping until the recruiter records a first view. It also says what nobody knows yet, which is how many other people the same field affected.</p>
+<div class="walkthrough-lesson"><h3>The judgment</h3><p>One reversal proves the failure is possible, not how common it is. The note says that plainly, asks for a sample check, and does not call the problem solved.</p></div>
+<div class="walkthrough-actions"><a href="https://github.com/ellehelvig/people-leadership-os/blob/main/examples/connected-case/brief.md">Read the CPO note →</a><a href="https://github.com/ellehelvig/people-leadership-os/blob/main/examples/connected-case/README.md">See the issues behind it →</a></div>
+</article>
+<section class="walkthrough" aria-labelledby="limits-title">
+<h2 id="limits-title">What this does not show</h2>
+<p>One invented case is a story, not evidence. It does not show that any of this works in a real organization, that the review meets any law, or that the tools are ready to use. Nothing on this page is legal advice.</p>
+<div class="walkthrough-actions"><a href="walkthroughs.html">Read all project walkthroughs →</a><a href="validation.html">See what was tested →</a><a href="#steps">Back to the steps ↑</a></div>
+</section>
+</main>
+<footer><span>© 2026 Elle Helvig</span><a href="index.html">Back to portfolio</a><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

@@ -1,21 +1,23 @@
 # Elle Helvig | HR transformation and applied AI
 
-A portfolio for recruiters and HR/AI leaders reviewing my independent project work for remote Director and Senior Manager roles in talent management, AI enablement, and HR transformation.
+A portfolio for recruiters and HR/AI leaders reviewing independent project work by an HR and talent leader seeking remote roles as Chief of Staff to a Chief People Officer, and Director and Senior Manager roles in talent management, AI enablement, and HR transformation.
 Explore the design choices, executable examples, and limits behind each case study.
 
 [Open the portfolio](https://ellehelvig.github.io/) · [Playbook evidence](https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/docs/evidence-index.md) · [Resolve demo](https://ellehelvig.github.io/peopleops-resolution-agent/) · [Resolve results](https://github.com/ellehelvig/peopleops-resolution-agent/blob/main/docs/evaluation-results.md)
 
-[Project walkthroughs](https://ellehelvig.github.io/walkthroughs.html)
+[Project walkthroughs](https://ellehelvig.github.io/walkthroughs.html) · [Connected case](https://ellehelvig.github.io/connected-case.html)
 
-## What I decided and what was tested
+## Evidence and testing
 
-I chose the HR problems, project order, case-study structure and evidence boundaries, and built the site with AI-assisted development. The site keeps synthetic software behavior separate from organizational outcomes.
+The site keeps synthetic software behavior separate from organizational outcomes.
 
 [Validation record](docs/portfolio-validation.md): local/source links, project navigation, keyboard access and desktop/mobile layout were checked. This does not establish employment outcomes, adoption or production readiness.
 
 ## Selected work
 
 - **[HR AI Transformation Playbook](https://github.com/ellehelvig/hr-ai-transformation-playbook):** Choose an HR AI use case, redesign the work, and inspect a governed pilot decision on fictional evidence. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#playbook) · [Run locally](https://github.com/ellehelvig/hr-ai-transformation-playbook#try-a-pilot-evidence-review-no-packages) · [Evidence](https://github.com/ellehelvig/hr-ai-transformation-playbook/blob/main/docs/evidence-index.md)
+
+- **[The Human Boundary](https://github.com/ellehelvig/the-human-boundary):** Decide what AI should do in an HR process, what must stay human, and whether the human review is real. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#human-boundary) · [Run locally](https://github.com/ellehelvig/the-human-boundary#quick-start) · [Evidence](https://github.com/ellehelvig/the-human-boundary/blob/main/reports/examples/resume-screening-as-deployed.md)
 
 - **[People Leadership OS](https://github.com/ellehelvig/people-leadership-os):** Run a fictional Office of the CPO through issues, a source-linked weekly brief, a project board and decision records. [Walkthrough](https://ellehelvig.github.io/walkthroughs.html#leadership-os) · [Run locally](https://github.com/ellehelvig/people-leadership-os#run-the-brief-check-locally) · [Evidence](https://github.com/ellehelvig/people-leadership-os/blob/main/briefs/2026-w46-cpo-brief.md)
 
@@ -53,4 +55,4 @@ Link to current project evidence instead of copying test counts into this site. 
 
 ## Content and rights
 
-[MIT](LICENSE) covers original source code and verified original design contributions only. Personal biography, career history, portraits, and testimonials are **all rights reserved**. Personal content in `README.md` and `index.html` is excluded. `og-image.png`, `apple-touch-icon.png`, and `favicon-32.png` are excluded uploads pending origin confirmation. [NOTICE](NOTICE) lists every excluded file path and third-party exception; the [asset-origin inventory](docs/asset-origin.md) records the checks. Review screenshots are outside MIT.
+[MIT](LICENSE) covers original source code and verified original design contributions only. Personal biography, career history, portraits, and testimonials are **all rights reserved**. Personal content in `README.md`, `index.html`, `walkthroughs.html` and `connected-case.html` is excluded. `og-image.png`, `apple-touch-icon.png`, and `favicon-32.png` are excluded uploads pending origin confirmation. [NOTICE](NOTICE) lists every excluded file path and third-party exception; the [asset-origin inventory](docs/asset-origin.md) records the checks. Review screenshots are outside MIT.
